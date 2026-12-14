@@ -1,0 +1,6 @@
+{
+  "name": "Connecting the Stars",
+  "description": "An interactive 3D cosmic particle and Orion constellation experience powered by Three.js and real-time MediaPipe hand gesture tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
